@@ -1,0 +1,49 @@
+# Build output
+build/
+*.exe
+*.obj
+*.o
+*.mod
+*.lib
+*.exp
+*.dll
+*.a
+*.dylib
+
+# IDE / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+CMakeScripts/
+
+# Fortran module files
+*.smod
+
+# Test outputs
+tests/*.exe
+tests/*.o
+
+# Vcpkg
+vcpkg_installed/
+
+# Model weights (download separately — too large for git)
+tinyllama/
+
+# Temp files (old prototypes and test artifacts)
+tmp/
+
+# Bundled libraries (OpenBLAS is large binary)
+lib/openblas/lib/
+lib/openblas/bin/
